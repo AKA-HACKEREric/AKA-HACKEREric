@@ -101,12 +101,15 @@ Selected projects currently under active development. These are not publicly rel
 
 </div>
 
-### Contribution Activity
+
+<h3 align="center">Contribution Activity</h3>
 
 <div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AKA-HACKEREric&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph">
-
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AKA-HACKEREric&theme=github-compact&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
 </div>
 
 ---
