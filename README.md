@@ -1,55 +1,109 @@
 # HACKER Eric
 
-### Independent Developer | Python & Web Development
+### Independent Developer | Python · Web Development · AI
 
-Building things, experimenting with technology, and learning through development.
+I build software, explore emerging technologies, and turn ideas into practical projects.
+
+Interested in software engineering, automation, AI integration, and open-source development.
+
+[GitHub Profile](https://github.com/AKA-HACKEREric) · [Public Repositories](https://github.com/AKA-HACKEREric?tab=repositories)
 
 ---
 
 ## About Me
 
-- Python & Web Developer
-- Interested in AI, Automation, and Software Engineering
-- Exploring Linux and Open Source
-- Always working on something new
+I'm an independent developer with a strong interest in software development and technology.
 
-## Tech Stack
+My primary interests include:
 
-**Languages**
+- **Software Development** — Building applications, tools, and automation systems.
+- **Web Development** — Creating modern web interfaces and interactive experiences.
+- **Artificial Intelligence** — Exploring AI APIs, integrations, and agent-based workflows.
+- **Open Source** — Learning from the developer community and contributing to projects.
+- **Linux & Systems** — Exploring operating systems, environments, and system customization.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+I believe in learning by building, experimenting, and continuously improving.
 
-**Tools & Technologies**
+---
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Discord.py](https://img.shields.io/badge/Discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)
+## Technical Skills
 
-## Featured Projects
+### Programming Languages
 
-- **Bro Bot** — A multifunctional Discord bot with AI integration.
+
+
+
+\
+
+
+### Frameworks & Technologies
+
+
+\
+
+
+### Development Tools
+
+
+
+
+\
+
+
+---
+
+## Public Projects
+
+Projects currently available to the public.
+
+### Super-Radar
+
+
+
+An independently developed project.
+
+[View Repository](https://github.com/AKA-HACKEREric/Super-Radar)
+
+---
+
+## Projects in Development
+
+Selected projects currently under development. These are not presented as released public repositories.
+
+- **Bro Bot** — A multifunctional Discord bot with AI integration and server management features.
 - **PocketCode** — A web-based coding environment.
 - **eDEX-HACK** — A customized desktop terminal experience.
 
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=AKA-HACKEREric&show_icons=true&include_all_commits=true&hide_rank=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=AKA-HACKEREric\&show_icons=true\&include_all_commits=true\&hide_rank=true\&theme=transparent\&hide_border=true)" height="180" alt="GitHub Statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AKA-HACKEREric&layout=compact&langs_count=6&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AKA-HACKEREric\&layout=compact\&langs_count=6\&theme=transparent\&hide_border=true)" height="180" alt="Top Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=AKA-HACKEREric&theme=transparent&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=AKA-HACKEREric\&theme=transparent\&hide_border=true)" width="100%" alt="GitHub Contribution Streak" /> \</p>
+
+### Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=AKA-HACKEREric&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=AKA-HACKEREric\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="Contribution Activity Graph" /> \</p>
+
+---
+
 ## Currently Exploring
 
-- Open Source Contribution
+- Open Source Contribution & Collaboration
 - AI Agent Development
 - Software Architecture
 - Internationalization (i18n)
+- Linux & System Administration
 
 ---
 
-### Connect
+## Connect With Me
 
-GitHub: [@AKA-HACKEREric](https://github.com/AKA-HACKEREric)
+- **GitHub:** [@AKA-HACKEREric](https://github.com/AKA-HACKEREric)
 
 ---
 
-*Build. Experiment. Improve.*
+\<p align="center">
+&#x20; \<sub>Building · Experimenting · Improving\</sub>
+\</p>
