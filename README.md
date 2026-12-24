@@ -1,7 +1,7 @@
 
 # HACKER Eric
 
-### Independent Developer | Python · Web Development · AI
+### Independent Developer | Python · Web Development · Vibe Coding
 
 Building software, exploring technologies, and turning ideas into practical solutions.
 
